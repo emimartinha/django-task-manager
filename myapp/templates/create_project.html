@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Create a new project</h1>
+<form method="post" id="create-project-form">
+    {% csrf_token %}
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+    
+    <label for="description">Description:</label>
+    <textarea id="description" name="description" required></textarea><br><br>
+    
+    <button type="submit">Create Project</button>
+</form>
+{% endblock %}

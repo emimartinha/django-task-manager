@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<h1>{{ title }}</h1>
+<img src="{% static 'emi.png' %}" alt="Project illustration">
+<p>Welcome to the Task Manager demo application. This project shows how to create and manage Projects and Tasks using Django models, views, and templates.</p>
+<p>Use the navigation menu to browse existing projects, review assigned tasks, and add new entries as part of your practice workflow.</p>
+{% endblock %}

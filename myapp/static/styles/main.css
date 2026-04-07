@@ -1,0 +1,35 @@
+body {
+    background-color: black;
+    color: whitesmoke;
+    font-family: Arial, sans-serif;
+
+}
+
+.navbar {
+    background-color: #404040;
+    padding: 5px 10px;
+}
+.navbar ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+.navar ul li{
+    list-style: none;
+    text-decoration: none;
+
+
+}
+.navbar ul li a{
+    color: white;
+}
+.navbar ul li a:hover{
+    color: aquamarine;
+}
+
+.card{
+    background-color: #404040;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
